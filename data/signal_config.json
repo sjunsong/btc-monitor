@@ -1,0 +1,18 @@
+{
+  "btc_1h_move_pct": 3.0,
+  "btc_24h_move_pct": 8.0,
+  "cluster_min_sources": 3,
+  "cluster_window_min": 45,
+  "critical_score": 10,
+  "day_threshold": 7,
+  "disabled_feeds": [],
+  "extra_feeds": [],
+  "fng_jump": 10,
+  "fresh_max_min": 90,
+  "max_items": 8,
+  "max_wakes_per_day": 15,
+  "mempool_fee_sat_vb": 100,
+  "min_gap_min": 20,
+  "night_threshold": 9,
+  "poll_sec": 240
+}

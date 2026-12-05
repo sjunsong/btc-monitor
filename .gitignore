@@ -1,0 +1,6 @@
+logs/
+state/
+__pycache__/
+*.pyc
+*.secret
+.env

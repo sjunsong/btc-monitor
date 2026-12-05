@@ -1,0 +1,64 @@
+name: btc-monitor
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: poll every source but post no webhooks and save no state"
+        type: boolean
+        default: true
+
+# One run at a time: a queued run waits for the current one instead of overlapping it.
+concurrency:
+  group: btc-monitor
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # only used to push the `state` branch
+
+jobs:
+  monitor:
+    # Scheduled runs stay off until the repo variable MONITOR_ENABLED is "true".
+    if: github.event_name != 'schedule' || vars.MONITOR_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+      STRICT: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+      WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
+      WEBHOOK_URL_PRICE: ${{ secrets.WEBHOOK_URL_PRICE }}
+      WEBHOOK_URL_ADDR: ${{ secrets.WEBHOOK_URL_ADDR }}
+      WEBHOOK_URL_SIGNAL: ${{ secrets.WEBHOOK_URL_SIGNAL }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      TZ: America/Edmonton
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Load state branch
+        uses: actions/checkout@v4
+        with:
+          ref: state
+          path: state
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install --quiet cryptography
+
+      - name: Run monitors once
+        run: python run_once.py
+
+      - name: Save state (single force-pushed commit on `state`)
+        if: ${{ always() && !cancelled() && env.DRY_RUN != '1' }}
+        working-directory: state
+        run: |
+          git config user.name "btc-monitor[bot]"
+          git config user.email "btc-monitor@users.noreply.github.com"
+          git checkout --orphan next
+          git add -A
+          git commit -q -m "state $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force origin next:state
