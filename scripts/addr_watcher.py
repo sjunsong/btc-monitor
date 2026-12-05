@@ -568,7 +568,7 @@ def sweep_once(state, rows, addr_index) -> None:
     state["pending"] = pending[-PENDING_MAX:]
     state["sweeps"] = state.get("sweeps", 0) + 1
     try:
-        maybe_post(state, state["pending"], False)
+        maybe_post(state, state["pending"], DRY_RUN)
     except Exception:
         log.exception("webhook post failed; %d transfer(s) kept pending", len(state["pending"]))
     state["last_run_ts"] = int(time.time())

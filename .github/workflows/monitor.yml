@@ -33,6 +33,7 @@ jobs:
       WEBHOOK_URL_SIGNAL: ${{ secrets.WEBHOOK_URL_SIGNAL }}
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       TZ: America/Edmonton
+      ADDR_WORKERS: "3"
     steps:
       - uses: actions/checkout@v4
 

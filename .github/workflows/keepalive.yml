@@ -1,0 +1,31 @@
+name: keepalive
+
+# Public repositories auto-disable scheduled workflows after 60 days with no
+# repository activity. Pushes to the `state` branch may not count; this monthly
+# commit to the default branch does.
+on:
+  schedule:
+    - cron: "17 12 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Touch .keepalive on the default branch
+        run: |
+          git config user.name "btc-monitor[bot]"
+          git config user.email "btc-monitor@users.noreply.github.com"
+          date -u +%Y-%m-%dT%H:%MZ > .keepalive
+          git add .keepalive
+          git diff --cached --quiet && echo "no change" && exit 0
+          git commit -m "keepalive $(date -u +%Y-%m-%d)"
+          git push

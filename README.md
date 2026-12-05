@@ -25,3 +25,10 @@ Actions > btc-monitor > Run workflow. `dry_run` (default on) polls every source 
 
 ## Local
 `python3 run_once.py` with `BTC_STATE_DIR`, `DRY_RUN=1`, and the env vars above (any dummy 64-hex secret for a dry run).
+
+## 60-day schedule disable
+GitHub may auto-disable scheduled workflows on a public repository after 60 days
+with no activity on the default branch (a push to `state` may not count). A monthly
+`keepalive` workflow commits `.keepalive` on `main` to reset that clock. If the
+workflow ever shows as `disabled_inactivity`, re-enable it from the Actions tab
+(or `gh workflow enable monitor.yml`).

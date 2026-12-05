@@ -822,6 +822,7 @@ def scan_feeds(feeds: list[dict], health: dict, now: float, force: bool = False)
             return False
         return force or now - h.get("last", 0) >= f.get("every", 240) - 15
     due = [f for f in feeds if is_due(f)]
+    log.info("scanning %d/%d due feeds", len(due), len(feeds))
     items: list[dict] = []
     byname = {f["name"]: f for f in feeds}
     with cf.ThreadPoolExecutor(max_workers=8) as ex:

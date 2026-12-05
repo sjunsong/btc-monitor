@@ -734,7 +734,7 @@ def main(argv: list[str]) -> int:
     if len(argv) > 1 and argv[1] == "--self-test":
         return self_test()
     once = "--once" in argv[1:]
-    dry = "--dry-run" in argv[1:]
+    dry = "--dry-run" in argv[1:] or DRY_RUN
     unknown = [a for a in argv[1:] if a not in {"--once", "--dry-run"}]
     if unknown:
         print(f"unknown argument: {unknown[0]}", file=sys.stderr)
