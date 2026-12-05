@@ -25,7 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
-      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+      # Compare to true/'true' so a dispatch of dry_run=false is not treated as a dry run
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && (inputs.dry_run == true || inputs.dry_run == 'true') && '1' || '0' }}
       STRICT: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
       WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
       WEBHOOK_URL_PRICE: ${{ secrets.WEBHOOK_URL_PRICE }}
