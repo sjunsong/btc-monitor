@@ -1,0 +1,24 @@
+{
+ "started_utc": "2026-12-06T08:49:46Z",
+ "finished_utc": "2026-12-06T08:52:46Z",
+ "dry_run": false,
+ "run_url": "https://github.com/sjunsong/btc-monitor/actions/runs/47629874106",
+ "monitors": {
+  "addr": {
+   "rc": 0,
+   "seconds": 49.7
+  },
+  "flow": {
+   "rc": 0,
+   "seconds": 0.4
+  },
+  "price": {
+   "rc": 0,
+   "seconds": 180.2
+  },
+  "signal": {
+   "rc": 0,
+   "seconds": 2.7
+  }
+ }
+}

@@ -1,0 +1,487 @@
+{
+ "alerts": {},
+ "last_ok_ts": 1796546986,
+ "polls": 13,
+ "snapshots": [
+  {
+   "balances": {
+    "Binance": {
+     "balance": 695809.311689,
+     "change_24h": 10719.4717,
+     "change_24h_pct": 1.56
+    },
+    "Bitfinex": {
+     "balance": 437490.773882,
+     "change_24h": 2707.357822,
+     "change_24h_pct": 0.62
+    },
+    "Bitget": {
+     "balance": 34343.04,
+     "change_24h": 0.0,
+     "change_24h_pct": 0.0
+    },
+    "Bithumb": {
+     "balance": 8092.621629,
+     "change_24h": -89.099169,
+     "change_24h_pct": -1.09
+    },
+    "Bitstamp": {
+     "balance": 4201.722367,
+     "change_24h": -787.129136,
+     "change_24h_pct": -15.78
+    },
+    "Bybit": {
+     "balance": 76928.331984,
+     "change_24h": 2913.398387,
+     "change_24h_pct": 3.94
+    },
+    "Coinbase Pro": {
+     "balance": 812051.686934,
+     "change_24h": -34506.439708,
+     "change_24h_pct": -4.08
+    },
+    "Coinone": {
+     "balance": 6717.361192,
+     "change_24h": -5.07778,
+     "change_24h_pct": -0.08
+    },
+    "Gate": {
+     "balance": 27256.44732,
+     "change_24h": 716.498565,
+     "change_24h_pct": 2.7
+    },
+    "Gemini": {
+     "balance": 79137.258881,
+     "change_24h": -88.446126,
+     "change_24h_pct": -0.11
+    },
+    "Kraken": {
+     "balance": 197468.363737,
+     "change_24h": 8118.845555,
+     "change_24h_pct": 4.29
+    },
+    "KuCoin": {
+     "balance": 9507.94,
+     "change_24h": 395.75,
+     "change_24h_pct": 4.34
+    },
+    "OKX": {
+     "balance": 185727.484814,
+     "change_24h": -357.116898,
+     "change_24h_pct": -0.19
+    },
+    "Poloniex": {
+     "balance": 2526.64398,
+     "change_24h": -166.849173,
+     "change_24h_pct": -6.19
+    },
+    "bitFlyer": {
+     "balance": 54103.966476,
+     "change_24h": -52.979882,
+     "change_24h_pct": -0.1
+    }
+   },
+   "ts": 1796510663
+  },
+  {
+   "balances": {
+    "Binance": {
+     "balance": 695809.311689,
+     "change_24h": 10719.4717,
+     "change_24h_pct": 1.56
+    },
+    "Bitfinex": {
+     "balance": 437490.773882,
+     "change_24h": 2707.357822,
+     "change_24h_pct": 0.62
+    },
+    "Bitget": {
+     "balance": 34343.04,
+     "change_24h": 0.0,
+     "change_24h_pct": 0.0
+    },
+    "Bithumb": {
+     "balance": 8092.621629,
+     "change_24h": -89.099169,
+     "change_24h_pct": -1.09
+    },
+    "Bitstamp": {
+     "balance": 4201.722367,
+     "change_24h": -787.129136,
+     "change_24h_pct": -15.78
+    },
+    "Bybit": {
+     "balance": 76928.331984,
+     "change_24h": 2913.398387,
+     "change_24h_pct": 3.94
+    },
+    "Coinbase Pro": {
+     "balance": 812051.686934,
+     "change_24h": -34506.439708,
+     "change_24h_pct": -4.08
+    },
+    "Coinone": {
+     "balance": 6717.361192,
+     "change_24h": -5.07778,
+     "change_24h_pct": -0.08
+    },
+    "Gate": {
+     "balance": 27256.44732,
+     "change_24h": 716.498565,
+     "change_24h_pct": 2.7
+    },
+    "Gemini": {
+     "balance": 79137.258881,
+     "change_24h": -88.446126,
+     "change_24h_pct": -0.11
+    },
+    "Kraken": {
+     "balance": 197468.363737,
+     "change_24h": 8118.845555,
+     "change_24h_pct": 4.29
+    },
+    "KuCoin": {
+     "balance": 9507.94,
+     "change_24h": 395.75,
+     "change_24h_pct": 4.34
+    },
+    "OKX": {
+     "balance": 185727.484814,
+     "change_24h": -357.116898,
+     "change_24h_pct": -0.19
+    },
+    "Poloniex": {
+     "balance": 2526.64398,
+     "change_24h": -166.849173,
+     "change_24h_pct": -6.19
+    },
+    "bitFlyer": {
+     "balance": 54103.966476,
+     "change_24h": -52.979882,
+     "change_24h_pct": -0.1
+    }
+   },
+   "ts": 1796511401
+  },
+  {
+   "balances": {
+    "Binance": {
+     "balance": 695809.311689,
+     "change_24h": 10719.4717,
+     "change_24h_pct": 1.56
+    },
+    "Bitfinex": {
+     "balance": 437490.773882,
+     "change_24h": 2707.357822,
+     "change_24h_pct": 0.62
+    },
+    "Bitget": {
+     "balance": 34343.04,
+     "change_24h": 0.0,
+     "change_24h_pct": 0.0
+    },
+    "Bithumb": {
+     "balance": 8092.621629,
+     "change_24h": -89.099169,
+     "change_24h_pct": -1.09
+    },
+    "Bitstamp": {
+     "balance": 4201.722367,
+     "change_24h": -787.129136,
+     "change_24h_pct": -15.78
+    },
+    "Bybit": {
+     "balance": 76928.331984,
+     "change_24h": 2913.398387,
+     "change_24h_pct": 3.94
+    },
+    "Coinbase Pro": {
+     "balance": 812051.686934,
+     "change_24h": -34506.439708,
+     "change_24h_pct": -4.08
+    },
+    "Coinone": {
+     "balance": 6717.361192,
+     "change_24h": -5.07778,
+     "change_24h_pct": -0.08
+    },
+    "Gate": {
+     "balance": 27256.44732,
+     "change_24h": 716.498565,
+     "change_24h_pct": 2.7
+    },
+    "Gemini": {
+     "balance": 79137.258881,
+     "change_24h": -88.446126,
+     "change_24h_pct": -0.11
+    },
+    "Kraken": {
+     "balance": 197468.363737,
+     "change_24h": 8118.845555,
+     "change_24h_pct": 4.29
+    },
+    "KuCoin": {
+     "balance": 9507.94,
+     "change_24h": 395.75,
+     "change_24h_pct": 4.34
+    },
+    "OKX": {
+     "balance": 185727.484814,
+     "change_24h": -357.116898,
+     "change_24h_pct": -0.19
+    },
+    "Poloniex": {
+     "balance": 2526.64398,
+     "change_24h": -166.849173,
+     "change_24h_pct": -6.19
+    },
+    "bitFlyer": {
+     "balance": 54103.966476,
+     "change_24h": -52.979882,
+     "change_24h_pct": -0.1
+    }
+   },
+   "ts": 1796511637
+  },
+  {
+   "balances": {
+    "Binance": {
+     "balance": 695809.311689,
+     "change_24h": 10719.4717,
+     "change_24h_pct": 1.56
+    },
+    "Bitfinex": {
+     "balance": 437490.773882,
+     "change_24h": 2707.357822,
+     "change_24h_pct": 0.62
+    },
+    "Bitget": {
+     "balance": 34343.04,
+     "change_24h": 0.0,
+     "change_24h_pct": 0.0
+    },
+    "Bithumb": {
+     "balance": 8092.621629,
+     "change_24h": -89.099169,
+     "change_24h_pct": -1.09
+    },
+    "Bitstamp": {
+     "balance": 4201.722367,
+     "change_24h": -787.129136,
+     "change_24h_pct": -15.78
+    },
+    "Bybit": {
+     "balance": 76928.331984,
+     "change_24h": 2913.398387,
+     "change_24h_pct": 3.94
+    },
+    "Coinbase Pro": {
+     "balance": 812051.686934,
+     "change_24h": -34506.439708,
+     "change_24h_pct": -4.08
+    },
+    "Coinone": {
+     "balance": 6717.361192,
+     "change_24h": -5.07778,
+     "change_24h_pct": -0.08
+    },
+    "Gate": {
+     "balance": 27256.44732,
+     "change_24h": 716.498565,
+     "change_24h_pct": 2.7
+    },
+    "Gemini": {
+     "balance": 79137.258881,
+     "change_24h": -88.446126,
+     "change_24h_pct": -0.11
+    },
+    "Kraken": {
+     "balance": 197468.363737,
+     "change_24h": 8118.845555,
+     "change_24h_pct": 4.29
+    },
+    "KuCoin": {
+     "balance": 9507.94,
+     "change_24h": 395.75,
+     "change_24h_pct": 4.34
+    },
+    "OKX": {
+     "balance": 185727.484814,
+     "change_24h": -357.116898,
+     "change_24h_pct": -0.19
+    },
+    "Poloniex": {
+     "balance": 2526.64398,
+     "change_24h": -166.849173,
+     "change_24h_pct": -6.19
+    },
+    "bitFlyer": {
+     "balance": 54103.966476,
+     "change_24h": -52.979882,
+     "change_24h_pct": -0.1
+    }
+   },
+   "ts": 1796513253
+  },
+  {
+   "balances": {
+    "Binance": {
+     "balance": 695451.581997,
+     "change_24h": 8697.364294,
+     "change_24h_pct": 1.27
+    },
+    "Bitfinex": {
+     "balance": 437466.938652,
+     "change_24h": 2772.7337,
+     "change_24h_pct": 0.64
+    },
+    "Bitget": {
+     "balance": 34343.04,
+     "change_24h": 0.0,
+     "change_24h_pct": 0.0
+    },
+    "Bithumb": {
+     "balance": 8092.834855,
+     "change_24h": -51.343339,
+     "change_24h_pct": -0.63
+    },
+    "Bitstamp": {
+     "balance": 4271.721368,
+     "change_24h": -246.317046,
+     "change_24h_pct": -5.45
+    },
+    "Bybit": {
+     "balance": 76705.50338,
+     "change_24h": 1746.284043,
+     "change_24h_pct": 2.33
+    },
+    "Coinbase Pro": {
+     "balance": 812004.106883,
+     "change_24h": -29320.300596,
+     "change_24h_pct": -3.49
+    },
+    "Coinone": {
+     "balance": 6720.270668,
+     "change_24h": 8.047978,
+     "change_24h_pct": 0.12
+    },
+    "Gate": {
+     "balance": 27219.402659,
+     "change_24h": 744.911076,
+     "change_24h_pct": 2.81
+    },
+    "Gemini": {
+     "balance": 78579.548675,
+     "change_24h": -518.524123,
+     "change_24h_pct": -0.66
+    },
+    "Kraken": {
+     "balance": 197604.113232,
+     "change_24h": 4615.55809,
+     "change_24h_pct": 2.39
+    },
+    "KuCoin": {
+     "balance": 9507.94,
+     "change_24h": 395.75,
+     "change_24h_pct": 4.34
+    },
+    "OKX": {
+     "balance": 185741.260448,
+     "change_24h": -782.309903,
+     "change_24h_pct": -0.42
+    },
+    "Poloniex": {
+     "balance": 2526.516607,
+     "change_24h": -161.39127,
+     "change_24h_pct": -6.0
+    },
+    "bitFlyer": {
+     "balance": 54101.845577,
+     "change_24h": -129.945078,
+     "change_24h_pct": -0.24
+    }
+   },
+   "ts": 1796522424
+  },
+  {
+   "balances": {
+    "Binance": {
+     "balance": 696943.469906,
+     "change_24h": 2797.530719,
+     "change_24h_pct": 0.4
+    },
+    "Bitfinex": {
+     "balance": 437774.703465,
+     "change_24h": 1360.197283,
+     "change_24h_pct": 0.31
+    },
+    "Bitget": {
+     "balance": 34343.04,
+     "change_24h": 0.0,
+     "change_24h_pct": 0.0
+    },
+    "Bithumb": {
+     "balance": 8118.036851,
+     "change_24h": 9.53272,
+     "change_24h_pct": 0.12
+    },
+    "Bitstamp": {
+     "balance": 4200.493264,
+     "change_24h": 184.540475,
+     "change_24h_pct": 4.6
+    },
+    "Bybit": {
+     "balance": 77220.173983,
+     "change_24h": 1715.85974,
+     "change_24h_pct": 2.27
+    },
+    "Coinbase Pro": {
+     "balance": 812128.235558,
+     "change_24h": 71.549387,
+     "change_24h_pct": 0.01
+    },
+    "Coinone": {
+     "balance": 6715.704914,
+     "change_24h": -37.096993,
+     "change_24h_pct": -0.55
+    },
+    "Gate": {
+     "balance": 27573.093467,
+     "change_24h": 576.620649,
+     "change_24h_pct": 2.14
+    },
+    "Gemini": {
+     "balance": 78588.931634,
+     "change_24h": -445.068691,
+     "change_24h_pct": -0.56
+    },
+    "Kraken": {
+     "balance": 198119.639609,
+     "change_24h": 2024.32245,
+     "change_24h_pct": 1.03
+    },
+    "KuCoin": {
+     "balance": 9077.17,
+     "change_24h": -430.77,
+     "change_24h_pct": -4.53
+    },
+    "OKX": {
+     "balance": 185940.705071,
+     "change_24h": -246.312773,
+     "change_24h_pct": -0.13
+    },
+    "Poloniex": {
+     "balance": 2527.33498,
+     "change_24h": -5.375855,
+     "change_24h_pct": -0.21
+    },
+    "bitFlyer": {
+     "balance": 54067.109598,
+     "change_24h": -93.392319,
+     "change_24h_pct": -0.17
+    }
+   },
+   "ts": 1796546986
+  }
+ ]
+}

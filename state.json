@@ -1,0 +1,11 @@
+{
+  "last_alert_direction": "up",
+  "last_alert_price": 43836.95,
+  "last_alert_ts": 1796546986,
+  "last_checked_candle_ts": 1796547120,
+  "last_poll_ts": 1796547166,
+  "last_price": 43979.07,
+  "last_price_ts": 1796547120,
+  "source": "coinbase",
+  "spot_history": []
+}
