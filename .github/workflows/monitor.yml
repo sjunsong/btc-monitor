@@ -2,7 +2,8 @@ name: btc-monitor
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    # Offset by 2 minutes to avoid the :00/:05 load spike; still every 5 minutes.
+    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
